@@ -1,14 +1,14 @@
 // docmd.config.js
 module.exports = {
   // --- Core Metadata ---
-  siteTitle: 'My Documentation',
-  siteUrl: '', // e.g. https://mysite.com (Critical for SEO/Sitemap)
+  siteTitle: 'Buck',
+  siteUrl: 'https://docs.buck.onl', // e.g. https://mysite.com (Critical for SEO/Sitemap)
 
   // --- Branding ---
   logo: {
     light: 'assets/images/docmd-logo-dark.png',
     dark: 'assets/images/docmd-logo-light.png',
-    alt: 'Logo',
+    alt: 'buck',
     href: './',
   },
   favicon: 'assets/favicon.ico',
@@ -46,8 +46,6 @@ module.exports = {
         { title: 'Configuration', path: 'https://docs.docmd.io/configuration', icon: 'settings', external: true },
       ],
     },
-    { title: 'Live Editor', path: 'https://live.docmd.io', icon: 'pencil-ruler', external: true },
-    { title: 'GitHub', path: 'https://github.com/docmd-io/docmd', icon: 'github', external: true },
   ],
 
   // --- Plugins ---
@@ -57,14 +55,6 @@ module.exports = {
       openGraph: {
         defaultImage: '',   // e.g. 'assets/images/og-image.png'
       },
-      twitter: {
-        cardType: 'summary_large_image',
-      }
-    },
-    analytics: {
-      googleV4: {
-        measurementId: 'G-X9WTDL262N' // Replace with your GA Measurement ID
-      }
     },
     sitemap: {
       defaultChangefreq: 'weekly',  // e.g. 'daily', 'weekly', 'monthly'
@@ -76,7 +66,7 @@ module.exports = {
   },
 
   // --- Footer ---
-  footer: '© ' + new Date().getFullYear() + ' My Project. Built with [docmd](https://docmd.io).',
+  footer: '© ' + new Date().getFullYear() + ' Buck. Built with [docmd](https://docmd.io).',
   
   // --- Edit Link ---
   editLink: {
