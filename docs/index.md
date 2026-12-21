@@ -1,58 +1,53 @@
 ---
-title: "Welcome"
-description: "Welcome to your new documentation site."
+title: "Команды бота"
+description: "Обзор команд Telegram-бота Buck: способы вызова, права и навигация по документации."
 ---
 
-# Welcome to Your Docs 🚀
+# Команды бота
 
-Congratulations! You have successfully initialized a new **docmd** project.
+Документация описывает команды Telegram-бота **Buck** (`aitails`): как их вызывать, какие права нужны и что они делают.
 
-## Quick Start
+## Как вызывать команды
 
-You are currently viewing `docs/index.md`.
+Основной способ — через слово-обращение и команду:
 
-```bash
-npm start   # Start the dev server
-docmd build # Build for production
+```text
+<слово-обращение> <команда> [аргументы]
 ```
 
-## Features Demo
+Слова-обращения: `тейлз`, `тей`, `туй`, `тэй`, `тэйлз`, `лис`, `лисик`, `лисьяжопа`, `хвостики`, `хвостатый`, `tails`, `@airambleybot` (а также `@username` бота). Регистр не важен, запятая после слова-обращения допускается. Для команды `гпт` запятая после неё тоже допускается.
 
-### 1. Smart Containers
-::: callout tip "Did you know?"
-You can nest containers, add custom titles, and use emojis! :tada:
+Примеры:
+
+```text
+тейлз погода Москва
+тейлз, погода Москва
+тейлз гпт, объясни квантовую физику
+```
+
+Для начала работы отправьте `/start` — бот ответит приветствием. Подробнее: [/start](/commands/start/).
+
+::: callout info title:"Особые команды"
+- `!` — административные команды без слова-обращения: `!пред`, `!снятьпред`, `!крутить`.
+- Без слова-обращения также работают: `/start`, `@all`, РП-команды, брак, кастомные команды, ответы на сообщения бота и угадывание слов Wordle.
 :::
 
-::: card "Flexible Structure"
-Organize your content with cards.
-::: button "View Documentation" https://docs.docmd.io
-:::
+## Права
 
-### 2. Tabs & Code
-::: tabs
-== tab "JavaScript"
-```javascript
-console.log('Hello World');
-```
+| Роль | Как определяется | Что доступно |
+| --- | --- | --- |
+| Пользователь | любой участник чата | обычные команды, игры, экономика |
+| Администратор чата | администратор Telegram-чата | `!пред`, `!снятьпред`, настройки, приветствие, `@all`, создание кастомных команд |
+| Подписчик канала | подписка на `@bucketupdatez` | ферма |
 
-== tab "Python"
-```python
-print('Hello World')
-```
-:::
+## Разделы
 
-### 3. Diagrams (Mermaid)
-```mermaid
-graph TD;
-    A[Init] --> B{Build?};
-    B -->|Yes| C[Site Generated];
-    B -->|No| D[Keep Editing];
-```
-
-## Next Steps
-
-*   [Check the Official Documentation](https://docs.docmd.io)
-*   [Customize your Theme](https://docs.docmd.io/theming)
-*   [Deploy to GitHub Pages](https://docs.docmd.io/deployment)
-
-Happy documenting! 🎉
+- [/start](/commands/start/) — команда `/start` и `/старт`.
+- [Администрирование](/commands/admin/) — предупреждения, настройки, приветствие, тег всех.
+- [ИИ-команды](/commands/ai/) — GPT, генерация изображений, расшифровка голоса, диалог.
+- [Развлечения и утилиты](/commands/fun/) — шутки, пинг, статистика, случайные ответы.
+- [Игры](/commands/games/) — Wordle, слоты, ставки, питомцы, русская рулетка.
+- [Медиа](/commands/media/) — поиск музыки, озвучка, погода.
+- [Мемы](/commands/memes/) — демотиваторы, видеомемы, шакал, жмых, цитаты.
+- [Экономика](/commands/misc/) — токены и ферма.
+- [Социальные команды](/commands/social/) — профиль, ник, промокоды, конфетки, брак, РП, кастомные команды.

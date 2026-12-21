@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npx @docmd/core build",
+  "outputDirectory": "site",
+  "cleanUrls": true
+}

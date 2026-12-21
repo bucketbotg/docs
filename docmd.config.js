@@ -1,77 +1,61 @@
-// docmd.config.js
-module.exports = {
-  // --- Core Metadata ---
-  siteTitle: 'Buck',
-  siteUrl: 'https://docs.buck.onl', // e.g. https://mysite.com (Critical for SEO/Sitemap)
+export default {
+	// Base info
+	title: "Buck",
+	url: "https://docs.buck.onl",
 
-  // --- Branding ---
-  logo: {
-    light: 'assets/images/docmd-logo-dark.png',
-    dark: 'assets/images/docmd-logo-light.png',
-    alt: 'buck',
-    href: './',
-  },
-  favicon: 'assets/favicon.ico',
+	// Base setup
+	src: "docs",
+	out: "site",
+	base: "/",
 
-  // --- Source & Output ---
-  srcDir: 'docs',
-  outputDir: 'site',
+	// Branding
+	"logo": {
+	    "light": "assets/images/logo-dark.png",
+	    "dark": "assets/images/logo-light.png",
+	    "href": "/",
+	    "alt": "Buck",
+	    "height": "32px"
+	},
+	"favicon": "assets/favicon.ico",
 
-  // --- Theme & Layout ---
-  theme: {
-    name: 'default',            // Options: 'default', 'sky', 'ruby', 'retro'
-    defaultMode: 'system',  // 'light', 'dark', or 'system'
-    enableModeToggle: true, // Show mode toggle button
-    positionMode: 'top',    // 'top' or 'bottom'
-    codeHighlight: true,    // Enable Highlight.js
-    customCss: [],          // e.g. ['assets/css/custom.css']
-  },
+	// Theme
+	"theme": {
+	    "name": "default",
+	    "appearance": "system",
+	},
 
-  // --- Features ---
-  search: true,           // Built-in offline search
-  minify: true,           // Minify HTML/CSS/JS in build
-  autoTitleFromH1: true,  // Auto-generate page title from first H1
-  copyCode: true,         // Show "copy" button on code blocks
-  pageNavigation: true,   // Prev/Next buttons at bottom
+	// Layout settings
+	"layout": {
+	    "spa": true,
+	    "header": {
+	      "enabled": true
+	    },
+	    "sidebar": {
+	      "collapsible": true,
+	      "defaultCollapsed": false
+	    },
+	    "optionsMenu": {
+	      "position": "header",
+	      "components": {
+	        "search": true,
+	        "themeSwitch": true
+	      }
+	    },
+	    "focusMode": false,
+	    "print": false,
+	    "copyCode": false,
+	    "pageNavigation": true,
+	    "copyWidgets": {
+	      "enabled": false,
+	      "raw": false,
+	      "context": false
+	    }
+	},
 
-  // --- Navigation (Sidebar) ---
-  navigation: [
-    { title: 'Introduction', path: '/', icon: 'home' },
-    {
-      title: 'Guide',
-      icon: 'book-open',
-      collapsible: true,
-      children: [
-        { title: 'Getting Started', path: 'https://docs.docmd.io/getting-started/installation', icon: 'rocket', external: true },
-        { title: 'Configuration', path: 'https://docs.docmd.io/configuration', icon: 'settings', external: true },
-      ],
-    },
-  ],
-
-  // --- Plugins ---
-  plugins: {
-    seo: {
-      defaultDescription: 'Documentation built with docmd.',
-      openGraph: {
-        defaultImage: '',   // e.g. 'assets/images/og-image.png'
-      },
-    },
-    sitemap: {
-      defaultChangefreq: 'weekly',  // e.g. 'daily', 'weekly', 'monthly'
-      defaultPriority: 0.8          // Priority between 0.0 and 1.0
-    },
-    search: {},
-    mermaid: {},
-    llms: {}
-  },
-
-  // --- Footer ---
-  footer: '© ' + new Date().getFullYear() + ' Buck. Built with [docmd](https://docmd.io).',
-  
-  // --- Edit Link ---
-  editLink: {
-    enabled: false,
-    baseUrl: 'https://github.com/USERNAME/REPO/edit/main/docs',
-    text: 'Edit this page'
-  }
+	// Plugins settings
+	"plugins": {
+		"ai": {
+			"assistant": false
+		}
+	}
 };
