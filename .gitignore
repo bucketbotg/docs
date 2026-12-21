@@ -133,3 +133,4 @@ _backup
 _playground
 /dist
 _documentation
+.docmd
